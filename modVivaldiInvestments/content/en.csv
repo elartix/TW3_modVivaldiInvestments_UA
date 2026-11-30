@@ -1,0 +1,122 @@
+;meta[language=en]
+; id      |key(hex)|key(str)| text
+1122150000||option_vivaldiinvestments_MaxBalance|Maximum Balance (x100,000 Crowns)
+1122150002||panel_VivaldiInvestments|Vivaldi Investments
+1122150004||panel_Mods|Mods
+1122150005|00000000||Invest Crowns
+1122150007||preset_Mods_VivaldiInvestments|Vivaldi Investments Presets
+1122150008|00000000||Withdraw Crowns
+1122150010|00000000||Request Statement of Account
+1122150012|00000000||Exit
+1122150014|00000000||Conservative
+1122150016|00000000||Balanced
+1122150018|00000000||Aggressive
+1122150021||content_name_dlcvivaldiinvestments|Vivaldi Investments
+1122150022||dlc_vivaldi_desc|Adds a functioning investment system to Vivaldi's Bank in Novigrad Square
+1122150023||vivaldi_soa_title|Statement of Account (Vivaldi's Bank)
+1122150024||vivaldi_soa_desc|A sealed reckoning of crowns, deposits, withdrawals, and investment returns entered in the Grand Ledger of the House of Vivaldi
+1122150026|00000000||Speculative
+1122150027||vivinv_tutorial_group|Vivaldi Investments
+1122150028||vivinv_tutorial_overview_title|Overview
+1122150029||vivinv_tutorial_overview_desc|<font face="$BoldFont" size="22">Welcome to </font><font face="$BoldFont" size="22" color="#8A2424">Vivaldi Investments</font><font face="$BoldFont" size="22">!</font><br><br>The House of Vivaldi offers three services: <font color="#FFB300">invest</font> <font color="#FFB300">crowns</font>, <font color="#FFB300">withdraw</font> <font color="#FFB300">crowns</font>, and request a <font face="$ItalicFont" color="#8A2424">Statement of Account</font>.<br><br>When investing, you may choose a conservative, balanced, aggressive, or speculative venture. <br><br>Each offers a different prospect of profit and loss. Consult the corresponding tutorial before entrusting your coin to the House! <br><br>Your account is reckoned when you return to conduct business. Gains, losses, and applicable commissions are calculated for the days spent away, subject to the bank’s absence limit. You need not visit every day. <br><br>Withdraw available crowns whenever you require them. For a reckoning of your holdings, selected venture, and account performance, request a <font face="$ItalicFont" color="#8A2424">Statement of Account</font>. The bank’s terms appear under <font color="#FFB300">Notices and Disclaimers</font>.
+1122150030||vivinv_tutorial_conservative_title|Investing - Conservative
+1122150031||vivinv_tutorial_conservative_desc|<font color="#B8AA94">Risk Class</font>: <font color="#50B796">Low</font><br><font color="#B8AA94">Declared Venture</font>: <font color="#FFB300">Koviri Yew Contracts</font><br><br><font color="#B8AA94">Description</font>: Coin is placed in secured contracts for Koviri yew. A dependable trade for those who prefer steady earnings. The House credits a fixed daily return and charges no daily management commission.<br><br><font size="16" color="#B8AA94">Consult Notices and Disclaimers on your Statement of Account for the daily return, absence limit, and maximum balance</font><font size="16">.</font>
+1122150032||vivinv_tutorial_balanced_title|Investing - Balanced
+1122150033||vivinv_tutorial_balanced_desc|<font color="#B8AA94">Risk Class</font>: <font color="#FFB300">Moderate</font><br><font color="#B8AA94">Declared Venture</font>:<font color="#B8AA94"> </font><font color="#FFB300">Merchant Credit and Northern Bonds</font><br><br><font color="#B8AA94">Description</font>: Coin is divided between merchant credit and northern bonds. Returns depend upon trade and the ability of borrowers to honour their obligations. War taxes, unpaid debts, and the fortunes of kings can diminish the account. Holders of <font color="#FFB300">Temerian bonds </font>know how quickly a respectable promise can lose its worth.<br><br><font size="16" color="#B8AA94">Consult Notices and Disclaimers on your Statement of Account for the expected daily yield and management commission.</font>
+1122150034||vivinv_tutorial_aggressive_title|Investing - Aggressive
+1122150035||vivinv_tutorial_aggressive_desc|<font color="#B8AA94">Risk Class</font>: <font color="#E06E12">High</font><br><font color="#B8AA94">Declared Venture</font>: <font color="#FFB300">Asymetric Derivative Instruments</font><br><br><font color="#B8AA94">Description</font>: Coin is committed to <font color="#FFB300">asymmetric derivative instruments </font>of the Biberveldt sort: buying ahead of demand, trading upon market intelligence, and profiting from sudden changes in the price of goods. A shortage, a timely purchase, or an advantageous contract may bring handsome profits. Falling prices, false reports, bad paper, or a dishonest contracting party may leave the account considerably lighter. Merchants may insist that lightning cannot strike twice. The House offers no such assurance.<br><br><font size="16" color="#B8AA94">Consult Notices and Disclaimers on your Statement of Account for the expected daily yield and management commission</font>.
+1122150036||vivinv_tutorial_speculative_title|Investing - Speculative
+1122150037||vivinv_tutorial_speculative_desc|<font color="#B8AA94">Risk Class</font>: <font color="#E80834">Extreme</font><br><font color="#B8AA94">Declared Venture</font>: <font color="#FFB300">Skellige Sea Venture and Uninsured Freight Shares</font><br><br><font color="#B8AA94">Description</font>: Coin is committed to maritime trade between Skellige and the northern ports, purchasing shares in merchant voyages and the cargo they carry. A safe passage and favourable prices may bring a rich return. Storms, piracy, blockade, unpaid captains, or a ship lost with all hands may consume a considerable part of the investment. The House records the loss; it does not recover the cargo.<br><br><font color="#FFB300">Daily Market Hazards</font><br>Each settled day carries a <font color="#E80834">1.5% </font>chance of a <font color="#E80834">substantial loss of 40-60%</font>, or a <font color="#3AE839">2% </font>chance of a <font color="#3AE839">lucrative gain of 30-50%</font>. Regardless of your fortunes, the House will collect its daily commission.<br><br><font size="16" color="#B8AA94">Consult Notices and Disclaimers on your Statement of Account for the expected daily yield and management commission</font>.
+1122150038||vivinv_tutorial_withdraw_title|Withdrawing
+1122150039||vivinv_tutorial_withdraw_desc|Withdraw available crowns from your account whenever you require them. The bank settles the account before paying out, deducts the chosen amount from your balance, and places it in your purse. Withdrawing the entire balance closes the current venture.
+1122150040||vivinv_tutorial_statement_title|Statement of Account
+1122150041||vivinv_tutorial_title|Vivaldi Investments Tutorial
+1122150042||preset_value_vivaldiinvestments_default|Default
+1122150043||option_vivaldiinvestments_MaxSimDays|Maximum Simulated Days
+1122150044||vivinv_tutorial_statement_desc|Request a <font face="$ItalicFont" color="#8A2424">Statement of Account</font><font color="#8A2424"> </font>for a formal reckoning of your declared venture, deposits, withdrawals, and account performance as documented by the House.<br><br>The statement is not a live view of your account balance. Request another reckoning when you return to the bank for updated figures.<br><br><font size="16" color="#B8AA94">Daily yields, commissions, the absence limit, and the maximum balance are explained under Notices and Disclaimers</font>.
+1122150045||option_vivaldiinvestments_SOASettings|Statement of Account
+1122150046||option_vivaldiinvestments_ShowSOAStatusFlavor|Show Status Flavor
+1122150047||option_vivaldiinvestments_ShowSOACapitalHistory|Show Capital History
+1122150048||option_vivaldiinvestments_ShowSOAPerformanceMetrics|Show Performance Metrics
+1122150049||option_vivaldiinvestments_ShowSOANetYield|Show Net Yield
+1122150050||option_vivaldiinvestments_ShowSOAROI|Show Return on Investment
+1122150051||option_vivaldiinvestments_ShowSOACAGR|Show Annualized Growth Ratio
+1122150052||option_vivaldiinvestments_ShowSOAFinePrint|Show Fine Print
+1122150053||option_vivaldiinvestments_ShowSOATermExpectedYield|Show Expected Yield Term
+1122150054||option_vivaldiinvestments_ShowSOATermCommissions|Show Commission Term
+1122150055||option_vivaldiinvestments_ShowSOATermAbsenceLimit|Show Absence Limit Term
+1122150056||option_vivaldiinvestments_ShowSOATermMaxBalance|Show Maximum Balance Term
+1122150057||option_vivaldiinvestments_ShowSOALegalDisclaimer|Show Legal Disclaimer
+1122150058||vivinv_strategy_conservative|Koviri Yew Contracts (No Market Risk)
+1122150059||vivinv_strategy_balanced|Merchant Credit and Northern Bonds (Moderate Risk)
+1122150060||vivinv_strategy_aggressive|Asymetric Derivative Instruments (High Risk)
+1122150061||vivinv_strategy_speculative|Skellige Sea Venture and Uninsured Freight Shares (Extreme Risk)
+1122150062||vivinv_strategy_standard|Standard Ledger Holding
+1122150063||vivinv_perf_insufficient_term|Insufficient Term
+1122150064||vivinv_perf_dismal|Dismal
+1122150065||vivinv_perf_middling|Middling
+1122150066||vivinv_perf_respectable|Respectable
+1122150067||vivinv_perf_renowned|Renowned
+1122150068||vivinv_perf_dwarven_seal|Dwarven Seal of Approval
+1122150069||vivinv_wealth_peasant|Peasant
+1122150070||vivinv_wealth_temple_quarter_resident|Temple Quarter Resident
+1122150071||vivinv_wealth_journeyman_witcher|Journeyman Witcher
+1122150072||vivinv_wealth_free_city_merchant|Free City Merchant
+1122150073||vivinv_wealth_taxmans_target|Taxman's Target
+1122150074||vivinv_wealth_borsodi_auction_regular|Borsodi Auction Regular
+1122150075||vivinv_wealth_bankers_guild_associate|Banker's Guild Associate
+1122150076||vivinv_wealth_hierarch_square_royalty|Hierarch Square Royalty
+1122150077||vivinv_wealth_lord_regent|Lord Regent
+1122150078||vivinv_wealth_peer_grand_ledger|Peer of the Grand Ledger
+1122150079||vivinv_tax_audit_closed_unusual|Audit closed under unusual circumstances
+1122150080||vivinv_tax_former_delinquency_reconciled|Former tax delinquency reconciled — account under close observation
+1122150081||vivinv_tax_delinquent_arrears_outstanding|Adjudged tax delinquent — arrears of 1,000 Crowns assessed; payment outstanding
+1122150082||vivinv_tax_good_civic_standing|Taxpayer in good civic standing
+1122150083||vivinv_soa_header|<p align='center'>--------------------------------------------------------------<br><font color='#8A2424'>HOUSE OF VIVALDI<br>WRIT OF ACCOUNT AND SAFE-KEEPING</font><br>--------------------------------------------------------------</p>
+1122150084||vivinv_soa_intro|The following reckoning of coin, credit, and secured paper has been entered into the Grand Ledger of Vivaldi Bank for the bearer named below.<br><br>
+1122150085||vivinv_soa_account_bearer|<font color='#8C7161'>Account Bearer: </font>Geralt of Rivia<br>
+1122150086||vivinv_soa_wealth_class|<font color='#8C7161'>Wealth Class: </font>$S$<br>
+1122150087||vivinv_soa_tax_assessment|<font color='#8C7161'>Walthemore Mitty's Assessment: </font>$S$<br>
+1122150088||vivinv_soa_account_established|<br><font color='#8C7161'>Account Established: </font>Day $S$<br>
+1122150089||vivinv_soa_ledger_reckoning_day|<font color='#8C7161'>Day of Ledger Reckoning: </font>Day $S$<br>
+1122150090||vivinv_soa_term_of_account|<font color='#8C7161'>Term of Account: </font>$S$ Days<br>
+1122150091||vivinv_soa_investment_track_record|<font color="#8C7161">Account Performance: </font>$S$<br><br>
+1122150092||vivinv_soa_branch|<font color='#8C7161'>Branch: </font>Hierarch Square, Free City of Novigrad<br><br>
+1122150093||vivinv_soa_account_summary_header|<p align='center'>--------------------------------------------------------------<br><font color='#8A2424'>ACCOUNT SUMMARY</font><br>--------------------------------------------------------------</p>
+1122150094||vivinv_soa_declared_venture|<font color='#8C7161'>Declared Venture: </font>$S$<br><br>
+1122150095||vivinv_soa_peak_valuation|<font color='#8C7161'>Peak Valuation: </font>$S$ Crowns<br>
+1122150096||vivinv_soa_liquid_assets|<font color="#8C7161">Balance Held by the House: </font><font color="#B89A44">$S$ Crowns</font><br>
+1122150097||vivinv_soa_net_principal|<font color='#8C7161'>Net Principal Invested: </font>$S$ Crowns<br><br>
+1122150098||vivinv_soa_lifetime_principal|<font color="#8C7161">Total Crowns Invested: </font>$S$ Crowns<br>
+1122150099||vivinv_soa_lifetime_withdrawn|<font color="#8C7161">Total Crowns Withdrawn: </font>$S$ Crowns<br>
+1122150100||vivinv_soa_commissions_paid_negative|<font color='#8C7161'>Commissions Paid to the House: </font><font color='#8A3324'>$S$ Crowns</font><br>
+1122150101||vivinv_soa_commissions_paid_neutral|<font color='#8C7161'>Commissions Paid to the House: </font>$S$ Crowns<br>
+1122150102||vivinv_soa_net_yield_positive|<font color='#8C7161'>Net Yield: </font><font color='#395D4A'>$S$ Crowns</font><br>
+1122150103||vivinv_soa_net_yield_negative|<font color='#8C7161'>Net Yield: </font><font color='#8A3324'>$S$ Crowns</font><br>
+1122150104||vivinv_soa_net_yield_neutral|<font color='#8C7161'>Net Yield: </font>$S$ Crowns<br>
+1122150105||vivinv_soa_roi_positive|<font color='#8C7161'>Return on Investment: </font><font color='#395D4A'>$S$%</font><br>
+1122150106||vivinv_soa_roi_negative|<font color='#8C7161'>Return on Investment: </font><font color='#8A3324'>$S$%</font><br>
+1122150107||vivinv_soa_roi_neutral|<font color='#8C7161'>Return on Investment: </font>$S$%<br>
+1122150108||vivinv_soa_cagr_insufficient|<font color='#8C7161'>Annualized Growth Ratio: </font>Insufficient term<br>
+1122150109||vivinv_soa_cagr_positive|<font color='#8C7161'>Annualized Growth Ratio: </font><font color='#395D4A'>$S$x</font><br>
+1122150110||vivinv_soa_cagr_negative|<font color='#8C7161'>Annualized Growth Ratio: </font><font color='#8A3324'>$S$x</font><br>
+1122150111||vivinv_soa_notices_header|<br><p align='center'>--------------------------------------------------------------<br><font color='#606060'>NOTICES AND DISCLAIMERS</font><br>--------------------------------------------------------------</p>
+1122150112||vivinv_soa_notice_intro|<font color='#434747' size='19'>This writ reflects the balance entered in the ledger at the hour of issuance. Gains from active ventures depend upon market price, merchant solvency, and the good faith of all counterparties.</font><br><br>
+1122150113||vivinv_soa_notice_daily_yield|<font color='#434747' size='19'>The declared venture is customarily reckoned to yield, before commission, </font><font size='19'>$S$% </font><font color='#434747' size='19'>per day.</font><br><br>
+1122150114||vivinv_soa_notice_daily_commission|<font size="19" color="#434747">For the management of the declared venture and keeping of its accounts, the House retains a commission equal to </font><font size="19">$S$% </font><font size="19" color="#434747">of the corresponding day's closing balance.</font><br><br>
+1122150115||vivinv_soa_notice_absence_limit|<font color='#434747' size='19'>Should the bearer fail to present this writ for a span of </font><font size='19'>$S$ days</font><font color='#434747' size='19'>, the House of Vivaldi shall presume the bearer slain on the Path. All market exposure, dividend yields, and management levies will cease until the bearer's vitality is proven in person at the teller's desk.</font><br><br>
+1122150116||vivinv_soa_notice_max_balance|<font size="19" color="#434747">The House shall retain no more than </font><font size="19">$S$ Crowns </font><font size="19" color="#434747">in this account. Any excess at reckoning shall be retained by the House as an Excess Capital Surcharge and entered among commissions paid.</font><br><br>
+1122150117||vivinv_soa_notice_legal_disclaimer|<font color='#434747' size='19'>The House of Vivaldi bears no liability for losses arising from war, riot, sorcery, fire, piracy, confiscation, false identity, temple seizure, or failure of debtor or guarantor.<br><br>Sea ventures, uninsured freight, and speculative commodity bills are entered at the bearer's sole hazard. No relief shall be granted for cargo lost to storm, skerry, corsair, kayran, or poor judgment.</font><br><br>
+1122150118||vivinv_soa_footer|<br><p align='center'>--------------------------------------------------------------<br><font color='#8A2424' size='22'>Sealed by the House and entered in the Grand Ledger<br>By authority of Vimme Vivaldi, Novigrad Branch</font><br>--------------------------------------------------------------</p>
+1122150119||vivinv_popup_invest_crowns|Invest Crowns
+1122150120||vivinv_popup_withdraw_crowns|Withdraw Crowns
+1122150121||vivinv_msg_invest_conservative|Coin secured in Koviri yew contracts
+1122150122||vivinv_msg_invest_balanced|Coin allocated to merchant credit and northern bonds
+1122150123||vivinv_msg_invest_aggressive|Coin invested in asymetric derivative ventures
+1122150124||vivinv_msg_invest_speculative|Coin committed to Skellige sea ventures and uninsured freight shares
+1122150125||vivinv_msg_account_liquidated|Account liquidated. Declared venture removed.
+1122150126||vivinv_msg_no_coin_invest|No coin to invest... Time to check some noticeboards.
+1122150127||vivinv_msg_no_coin_withdraw|No coin to withdraw... See Vimme for a loan.
+1122150128||option_vivaldiinvestments_CalcSettings|Calculation Settings
+1122150129||vivinvMaximumBalanceLimitCrowns|Maximum Balance = <font color="#FFB300">{limit} Crowns</font>
+1122150130||option_dlcvivaldiinvestments|Vivaldi Investments
