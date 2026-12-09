@@ -1,17 +1,17 @@
 ;meta[language=en]
 ; id      |key(hex)|key(str)| text
-1122150000|||Invest Crowns
-1122150001|||Withdraw Crowns
-1122150002|||Request Statement of Account
-1122150003|||Exit
-1122150004|||Conservative
-1122150005|||Balanced
-1122150006|||Aggressive
+1122150000|00000000||Invest Crowns
+1122150001|00000000||Withdraw Crowns
+1122150002|00000000||Request Statement of Account
+1122150003|00000000||Exit
+1122150004|00000000||Conservative
+1122150005|00000000||Balanced
+1122150006|00000000||Aggressive
 1122150007|65F0FA7A|content_name_dlcvivaldiinvestments|Vivaldi Investments
 1122150008|7BEC43A1|dlc_vivaldi_desc|Adds a functioning bank and investing system to the world
 1122150009|B4812D0D|vivinv_soa_title|Statement of Account - Vivaldi Bank
 1122150010|05CB493C|vivinv_soa_desc|A sealed record of crowns, deposits, withdrawals, and investment returns held by the House of Vivaldi
-1122150011|||Speculative
+1122150011|00000000||Speculative
 1122150012|8B2701CF|vivinv_tutorial_group|Vivaldi Investments
 1122150013|643F62C2|vivinv_tutorial_overview_title|Overview
 1122150014|454508E7|vivinv_tutorial_overview_desc|<p align="center"><font face="$BoldFont" size="22">Welcome to </font><font face="$BoldFont" size="22" color="#8A2424">Vivaldi Investments</font><font face="$BoldFont" size="22">!</font><br><br>You can now <font color="#FF8400">open an account </font>with the <font color="#8A2424">House of Vivaldi </font>in <font color="#6FA8DC">Novigrad</font> and <font color="#49623A">Cianfanelli Bank</font> in <font color="#6FA8DC">Toussaint</font>. Each establishment operates independently of the other and offers three services: <font color="#FFB300">invest</font>, <font color="#FFB300">withdraw</font>, and <font color="#FFB300">request a </font>'<font face="$ItalicFont" color="#FFB300">Statement of Account</font>'. Since your accounts are <font color="#FF8400">unique to each bank</font>, you will have to pay a small fee to access your funds while away from their home branch.<br><br>When investing, you're encouraged to diversify your portfolio. Individual <font color="#FF8400">conservative</font>, <font color="#FF8400">balanced</font>, <font color="#FF8400">aggressive</font>, and <font color="#FF8400">speculative </font>ventures are available to you at each bank. Consult the corresponding tutorials before deciding how and where to invest!<br><br>Your account is settled whenever you return to conduct business. <font color="#3AE839">Gains</font>, <font color="#E80834">losses</font>, and applicable commissions are calculated for the days spent away. You do not need to visit every day, but the bank will not recognize returns for absences longer than laid out in their agreements.<br><br>Withdraw available coin whenever you please. Request a '<font face="$ItalicFont" color="#FFB300">Statement of Account</font>' to see how your holdings have fared. Each bank’s terms appear under their statements' <font face="$ItalicFont" color="#606060">Notices and Disclaimers </font>section.</p>
@@ -129,7 +129,7 @@
 1122150126|ADCAFC08|vivinv_cian_soa_account_bearer|<font color="#8C7161">Account Bearer: </font>Geralt of Rivia<br>
 1122150127|3FE6D2ED|vivinv_cian_soa_account_summary_header|<p align='center'>--------------------------------------------------------------<br><font color='#49623A'>ACCOUNT SUMMARY</font><br>--------------------------------------------------------------</p>
 1122150128|39C08DB7|vivinv_cian_soa_ventures_header|<br><p align='center'>--------------------------------------------------------------<br><font color='#49623A'>SCHEDULE OF VENTURES</font><br>--------------------------------------------------------------</p>
-1122150129|||Exit
+1122150129|00000000||Exit
 1122150130|986C2906|vivinv_cian_soa_notices_header|<br><p align='center'>--------------------------------------------------------------<br><font color='#606060'>ANNEX 37</font><br>--------------------------------------------------------------</p>
 1122150131|A3B851DA|vivinv_cian_soa_notice_intro|<font color='#434747' size='19'>This extract is accurate at the hour of issuance. Returns depend upon the harvest, the rate of the bizant, and the punctuality of the camerlengo.</font><br><br>
 1122150132|99D6BA3A|vivinv_cian_wealth_1|Bootblack
@@ -161,10 +161,10 @@
 1122150158|67F8F8EE|vivinv_cian_soa_venture_conservative|<font color="#B89A44">Happy Percentage Savings </font>- No Market Risk<br>
 1122150159|3A46D449|vivinv_cian_soa_venture_balanced|<font color="#B89A44">Loans for Her Grace’s Knights </font>- Moderate Risk<br>
 1122150160|B6A47705|vivinv_cian_soa_venture_aggressive|<font color="#B89A44">Toussaint Vineyard Shares </font>- High Risk<br>
-1122150161|||
-1122150162|||
-1122150163|||
-1122150164|||
+1122150161|00000000||
+1122150162|00000000||
+1122150163|00000000||
+1122150164|00000000||
 1122150165|2F526892|vivinv_cian_soa_venture_speculative|<font color="#B89A44">Bizant Exchange Ventures </font>- Extreme Risk<br>
 1122150167|0A1C5D5E|option_dlcvivaldiinvestments|Vivaldi Investments
 1122150168|F8D1E248|vivinv_tutorial_vivbank_title|Location: <font color="#8A2424">Vivaldi's Bank</font>
