@@ -38,7 +38,7 @@
 1122150035|95102C54|vivinv_wealth_5|Ласий шматок для податківця
 1122150036|95102C55|vivinv_wealth_6|Завсідник аукціону Борсоді
 1122150037|95102C56|vivinv_wealth_7|Член гільдії банкірів
-1122150038|95102C57|vivinv_wealth_8|Єрарх Новіґрадського Ринку
+1122150038|95102C57|vivinv_wealth_8|Єрарх Головного Новіґрадського Ринку
 1122150039|95102C58|vivinv_wealth_9|Лорд-регент
 1122150040|0CF55DE0|vivinv_wealth_10|Пер Великої Облікової Книги
 1122150041|7595145F|vivinv_tax_audit_closed_unusual|Перевірку завершено за незвичайних обставин
@@ -53,7 +53,7 @@
 1122150050|6936EA7B|vivinv_soa_account_established|<font color='#8C7161'>Рахунок відкрито: </font>День $S$<br>
 1122150051|AB9BA797|vivinv_soa_date_of_issue|<font color='#8C7161'>Дата видачі: </font>День $S$<br>
 1122150052|F5A1B9ED|vivinv_soa_term_of_account|<font color='#8C7161'>Час від відкриття рахунку: </font>$S$ дн.<br>
-1122150053|BD63718D|vivinv_soa_branch|<font color='#8C7161'>Відділення: </font>Площа Єрарха, Вільне місто Новіґрад<br><br>
+1122150053|BD63718D|vivinv_soa_branch|<font color='#8C7161'>Відділення: </font>Головний Ринок, Вільне місто Новіґрад<br><br>
 1122150054|CB0C2B83|vivinv_soa_account_summary_header|<p align='center'>--------------------------------------------------------------<br><font color='#8A2424'>ЗВЕДЕННЯ ЗА РАХУНКОМ</font><br>--------------------------------------------------------------</p>
 1122150055|CD1EB78C|vivinv_soa_peak_valuation|<font color='#8C7161'>Найбільша вартість активів: </font>$S$<br>
 1122150056|C8D4319B|vivinv_soa_liquid_assets|<font color="#8C7161">Залишок на рахунку: </font><font color="#B89A44">$S$</font><br>
